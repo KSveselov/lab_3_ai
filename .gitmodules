@@ -1,0 +1,3 @@
+[submodule "lab_4_v2/BERT-based-medical-text-de-identification"]
+	path = lab_4_v2/BERT-based-medical-text-de-identification
+	url = https://github.com/abrarmajeedi/BERT-based-medical-text-de-identification.git
