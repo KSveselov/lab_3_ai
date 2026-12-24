@@ -1,0 +1,12 @@
+{
+  "model": "DeepPavlov/rubert-base-cased",
+  "revision": "4036cab694767a299f2b9e6492909664d9414229",
+  "freeze_encoder": false,
+  "learning_rate": 0.00004,
+  "batch_size": 8,
+  "epochs": 5,
+  "weight_decay": 0.01,
+  "max_length": 192,
+  "seed": 4102,
+  "selection_metric": "validation_entity_micro_f1"
+}

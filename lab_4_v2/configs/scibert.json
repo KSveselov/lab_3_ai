@@ -1,0 +1,12 @@
+{
+  "model": "allenai/scibert_scivocab_uncased",
+  "revision": "24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1",
+  "freeze_encoder": true,
+  "learning_rate": 0.003,
+  "batch_size": 8,
+  "epochs": 4,
+  "weight_decay": 0.01,
+  "max_length": 192,
+  "seed": 4102,
+  "selection_metric": "validation_entity_micro_f1"
+}
